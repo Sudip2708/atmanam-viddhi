@@ -1,0 +1,10 @@
+{
+  "catalogue_url": "https://motherandsriaurobindo.in/e-library/books/english/",
+  "finished_at": "2026-12-16T14:12:26.637602+00:00",
+  "catalogue_books": 650,
+  "downloaded": 650,
+  "skipped_existing": 0,
+  "failed": 0,
+  "output_directory": "G:\\!!!PYTHON\\atmanam viddhi\\knihy\\mother_and_sri_aurobindo\\books",
+  "log_file": "_collection_log.jsonl"
+}
