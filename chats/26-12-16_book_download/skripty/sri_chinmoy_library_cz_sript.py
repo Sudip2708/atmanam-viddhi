@@ -16,7 +16,7 @@ from markdownify import markdownify
 BASE_URL = "https://cz.srichinmoylibrary.com"
 BOOKS_URL = f"{BASE_URL}/allbooks"
 
-OUTPUT_DIR = Path("../../knihy/sri_chinmoy_library_cz")
+OUTPUT_DIR = Path("../../../knihy/sri_chinmoy_library_cz")
 ERROR_FILE = Path("download_errors.txt")
 
 REQUEST_DELAY = 0.3
