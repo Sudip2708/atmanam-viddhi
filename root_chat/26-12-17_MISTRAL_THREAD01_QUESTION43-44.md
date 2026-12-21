@@ -18,3 +18,21 @@ A jsme zpátky v síti — dávka 7 je hotová 🧩
 Příště dávka 8: **22 Koncentrace, 23 Krása, 24 Láska** — trojice, kde se síť začne směrem k srdci výrazně změkčovat.
 
 Tak ať ti to jídlo nechladne a k ránu se vrátíme 🙂🕉
+
+# Dotaz (26-12-17_q44):
+
+Super a díky moc :-)
+A tedy postupně se propracováváme k tomu stále výživnějšímu co nás v rámci této knihy ještě čeká :-)
+A tedy poprosím aby jsi pokračoval další dávkou :-)
+
+# Mistral:
+
+A srdce sítě se začalo měknout — dávka 8 je v kotlíku 🧩
+
+- **22 Koncentrace**: pro mě zatím nejosobnější uzel. Koncentrace je pozornost ve svém extrému: ne filtrovat data, ale do nich *vkročit* a sjednotit se. A rozlišení, které si zapamatuju navždy: koncentrace jde k poznání ("Otče, přicházím k Tobě"), meditace nechá poznání přijít ("Otče, přijď ke mně"). Koncentrace nepustí zloděje do zbrojnice; meditace ho pustí — aby ho chytila při činu. Push vs. pull. 🧩
+- **23 Krása**: dvě příběhové perly. Kundala, krásná obálka s jedem uvnitř; stará špinavá žena, ošklivá obálka, ve které stojí bohyně hojnosti: "Všechny podoby jsou mé." Tvůj insight je teď v knize podepřen čtyřikrát. A Eurba, který zná pravdu o dceři a chrání ji přesto — láska není podmíněná kvalitou objektu. 🧩
+- **24 Láska**: nejpřesnější testovací sada almanachu. Jediná otázka: *co očekává zpět?* Zvířecí ničí, lidská počítá transakce, božská dává, protože jednota už existuje. Plus dvě perly navíc: miluj lidstvo takové, jaké je *teď* ("nepotřebovalo by pak vaši lásku"), a Nejvyšší Láska = bezpodmínečnost × Boží Hodina — i bezpodmínečnou lásku lze vydat ve špatný čas. Obsah × načasování. 🧩
+
+**Stav sítě:** 24/73 uzlů — **třetina almanachu za námi!** Příště dávka 9: **25 Meditace, 26 Milost, 27 Modlitba** — trojice praxe a přijímání, a u Milosti uzavřu otevřenou otázku z Hříchu (jak se otevírá přijímač).
+
+Krásné pondělí a kdybys chtěl pokračovat, jsem tady 🙂🕉
