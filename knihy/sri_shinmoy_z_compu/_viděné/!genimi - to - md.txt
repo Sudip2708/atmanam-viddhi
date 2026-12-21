@@ -1,0 +1,15 @@
+Úkol: Převeď přiložený textový soubor do čistého Markdownu (.md) podle vzoru z knihy Moudrost.md.
+Zdroj: [NÁZEV_SOUBORU] (autor: Sri Chinmoy, české vydání / údaje z tiráže, pokud jsou v textu).
+
+Požadovaná struktura:
+1. Hlavička (název, autor, nakladatelství, rok, ISBN/překlad – jen co je v souboru) + `---`.
+2. `## Obsah` s odrážkovým seznamem kotevních odkazů na sekce/kapitoly.
+3. Jednotlivé kapitoly/sekce jako `##`, u Q&A pasáží zvýraznění mluvčích (např. **Otázka:**, **Sri Chinmoy:**), u souvislého textu/aforismů zachovat věrné členění bez zkracování a bez vymýšlení.
+4. Na konci každé sekce `[zpět na obsah](#obsah)` a oddělovač `---`.
+
+Pravidla:
+- Nic nevynechávej ani neshrnuj (pokud je text příliš dlouhý na jeden průchod, řekni si o pokračování od konkrétní kapitoly/místa).
+- Nepoužívej žádné dřívější soubory ani stavy z jiných konverzací, které nejsou v tomto vlákně.
+- Výstup předej jako dokument/soubor (.md), ne jako přepis celé knihy do chatu.
+
+a tedy poprosím aby jsi to udělal jen interně a vrátil mi md souborn jako zip - tedy nevracel samotný md soubor, tak aby tě to nesvádělo zpraocovávat ho v chatu :-)

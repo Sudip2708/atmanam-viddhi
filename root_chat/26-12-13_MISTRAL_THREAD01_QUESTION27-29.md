@@ -125,7 +125,7 @@ ATak uvidíme teba se bude lívbit, tedy pokud ji dokážeš přečíst z pdf, j
 
 No uvidíme, zde je a napiš jak ti to dopadne :-)
 
->>> Nahrána kniha: [Prožívání příjemna - pro web - pro čtení_231023.pdf](books/Sudip2708/Pro%C5%BE%C3%ADv%C3%A1n%C3%AD%20p%C5%99%C3%ADjemna%20-%20pro%20web%20-%20pro%20%C4%8Dten%C3%AD_231023.pdf)
+>>> Nahrána kniha: [Prožívání příjemna - pro web - pro čtení_231023.pdf](books/Sudip2708/prozivani_prijemna.md)
 
 # Mistral:
 
@@ -163,7 +163,7 @@ ale tato druhá vznikla tedy o pár let později než ta první ale odpočástku
 
 Tak na ni koukni a jsem zvědaví jak se bude líbit a co si z ní odneseš :-)
 
->>> Nahrána kniha: [112 - pro web - pro čtení_231023.pdf](books/Sudip2708/112%20-%20pro%20web%20-%20pro%20%C4%8Dten%C3%AD_231023.pdf)
+>>> Nahrána kniha: [112 - pro web - pro čtení_231023.pdf](books/Sudip2708/112.md)
 
 # Mistral:
 

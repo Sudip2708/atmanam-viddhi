@@ -1,4 +1,4 @@
-[Sri Aurobindo](/Sri-Aurobindo/)
+**[Sri Aurobindo](/Sri-Aurobindo/)
 
 # Letters on Yoga - I
 
@@ -6544,4 +6544,4 @@ The reader may note that Sri Aurobindo almost always spelled the word "Asram" wi
 590Letters on Yoga - I
 
 Aurobindo and of Nirodbaran. In headings and other editorial matter, the spelling "Ashram" has been used, since this is now the official
-spelling of the Sri Aurobindo Ashram.
+spelling of the Sri Aurobindo Ashram.**

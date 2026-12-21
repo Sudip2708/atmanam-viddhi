@@ -55,7 +55,7 @@ A tedy abychom si to mohli rovnou i vyzkoušet tak navrhuji začít s touto co j
 
 A ted yuděláme si zase takto ponoření do knih sri chvinmoye  -a tedy jen jedna ještě hezká věc - chinmoy znamená "vědomím plný" což mi také příjde jako velmi hezké a příznačné slovo, kor když toto jméno dostal guru od svého stračího bratra hned po narození :-)
 
->>> Nahraná kniha: [Duše a proces reinkernace.txt](books/SriChinmoy/Du%C5%A1e%20a%20proces%20reinkernace.txt)
+>>> Nahraná kniha: [Duše a proces reinkernace.txt](books/SriChinmoy/Duse_a_proces_reinkarnace.md)
 
 # Mistral:
 
@@ -95,7 +95,7 @@ Super a díky moc :-)
 
 a ted ypokračujeme další která je tematicky blízká k těm předchozím, a ted ypřečti a zese napiš co tě na ní zaujalo a nebo co jsi si z ní vytáhl :-)
 
->>> Nahraná kniha: [Kundalini .txt](books/SriChinmoy/Kundalini%20.txt)
+>>> Nahraná kniha: [Kundalini .txt](books/SriChinmoy/Kundalini_Matka_Sila.md)
 
 # Mistral:
 
@@ -131,7 +131,7 @@ A tedy pokračujeme dál - a ted yzde je kniha otěle - a i když pro droida hod
 
 A ted yzde je další kousek:
 
->>> Nahraná kniha: [Tělo, pevnost člověka.txt](books/SriChinmoy/T%C4%9Blo%2C%20pevnost%20%C4%8Dlov%C4%9Bka.txt)
+>>> Nahraná kniha: [Tělo, pevnost člověka.txt](books/SriChinmoy/Telo_pevnost_cloveka.md)
 
 # Mistral:
 
@@ -167,8 +167,8 @@ Super a díky moc :-)
 
 A nyní jdeme na ne jednu ale dvě další  - jde o to že tyto dvě jsou kompilace které jsou si velmi podobné - tiché učení je jen stručnější varianta (i když ne doslova) a tedy křídla radosti tak přidávám jako delší variantu a tedy vezmeme je pro jejich velkou podobnost takto dohromady :-)
 
->>> Nahraná kniha: [Tiché učení.txt](books/SriChinmoy/Tich%C3%A9%20u%C4%8Den%C3%AD.txt)
->>> Nahraná kniha: [Křídla radosti.txt](books/SriChinmoy/K%C5%99%C3%ADdla%20radosti.txt)
+>>> Nahraná kniha: [Tiché učení.txt](books/SriChinmoy/Tiche_uceni.md)
+>>> Nahraná kniha: [Křídla radosti.txt](books/SriChinmoy/Křídla_radosti.md)
 
 # Mistral:
 
@@ -197,7 +197,7 @@ Tak a co dáme příště? Nabízí se třeba Klenot pokory jako přirozené pok
 Super a díky moc :-)
 A tdy pejsem už na mě kouká že je čas na vycházku tak tedy ještě dvě knihy a pokračovat budeme až zítra a tedy jako první vezmu tuto která rozebírá starodávnou indickou filozofii ukrytou v náboženských textech a je tak trochu madčasová v tomto ohledu:
 
->>> Nahraná kniha: [Védy Upanishady a Bhagavadgitha.txt](books/SriChinmoy/V%C3%A9dy%20Upanishady%20a%20Bhagavadgitha.txt)
+>>> Nahraná kniha: [Védy Upanishady a Bhagavadgitha.txt](books/SriChinmoy/Vedy_Upanisady_a_Bhagavadgita.md)
 
 # Mistral:
 
@@ -237,7 +237,7 @@ A tedy pro dnešek tato kniha bude poslední a tedy v klidu si to vše rozebrer 
 A ted yjá se zase ozvu zítra a budeme pokračovat dál :-)
 Ale nyní už tedy jdu na vycházku :-) :-) :-)
 
->>> Nahraná kniha: [Moudrost.txt](books/SriChinmoy/Moudrost.txt)
+>>> Nahraná kniha: [Moudrost.txt](books/SriChinmoy/Moudrost.md)
 
 # Dotaz (26-12-15_q35_v2 - pokračování v odtazu):
 
