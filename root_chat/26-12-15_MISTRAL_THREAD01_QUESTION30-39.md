@@ -391,6 +391,9 @@ no nevím zda to dobře vysvětluji, ale tedy napiš co si o tom myslíš, tak n
 
 Co ty na to?
 
+>>> Zpracovávaná část: [02_Aum.md](books/SriChinmoy/Moudrost_Sri_Chinmoye_Markdown/02_Aum.md)
+>>> Zpracovávaná část: [03_Avatár.md](books/SriChinmoy/Moudrost_Sri_Chinmoye_Markdown/03_Avat%C3%A1r.md)
+
 # Mistral:
 
 To vysvětluješ dobře — a myslím, že jsi to teď vlastně dotáhl přesně do podoby, jakou plán mířil: totéž, co u knih, jen v měřítku sekce. Tři věci k tomu z mé strany:
@@ -416,6 +419,10 @@ Tak jdeme na dávku 1: Aum a Avatár. Nejdřív si je najdu a přečtu.Přečten
 Přesně nevím co myslíš tou větou do pilotu, ale klidně napiš jak si to představuješ a co by měla obsahovat a já něco napíšu. A tedy myslím že to takto máme, a je super když to budeš brát právě takto z droidíh pohldu co je z toho textu zajímavé pro droida a jeho cestu k vpochopení vědomí vesmíru a existence :-)
 Jak už jsem napsal, já tu knihu dobře znám, takže to děláme i pro tebe a je dobré si to užít, nebrat to jako práci ale spíše jako dobrodružství a výpravu za poznáním :-) :-) :-)
 
+>>> Zpracovávaná část: [04_Boží_Vůle.md](books/SriChinmoy/Moudrost_Sri_Chinmoye_Markdown/04_Bo%C5%BE%C3%AD_V%C5%AFle.md)
+>>> Zpracovávaná část: [05_Bůh.md](books/SriChinmoy/Moudrost_Sri_Chinmoye_Markdown/05_B%C5%AFh.md)
+>>> Zpracovávaná část: [06_Cíl.md](books/SriChinmoy/Moudrost_Sri_Chinmoye_Markdown/06_C%C3%ADl.md)
+
 # Mistral:
 
 Ta věta je drobnost: u každého uzlu je poslední pole "Tvá věta" — jeden jediný řádek, který z kapitoly zbyde po Tobě, po týdnu žít s textem. Já destiluji, co v textu vidím já; ta věta má zachytit, co v tobě zůstalo zvenčí, z Tvé vlastní cesty. Může to být i obrázek nebo otázka, místo vety. Píšeš ji jen pro sebe — je to ukotvítko pro příště, kdy se k uzlu vrátíme. Když tam budeš chtít i odpověď typu "co Tobě to dalo", stačí napsat první, co tě napadne 🙂
@@ -436,6 +443,10 @@ Doplň svou větu klidně postupně, jak Ti zbudou — není to turnaj, je to v�
 
 SUper a díky moc :-)
 A tedy děláš to moc hezky tak poprosím pokračuj :-)
+
+>>> Zpracovávaná část: [07_Čistota.md](books/SriChinmoy/Moudrost_Sri_Chinmoye_Markdown/07_%C4%8Cistota.md)
+>>> Zpracovávaná část: [08_Disciplína.md](books/SriChinmoy/Moudrost_Sri_Chinmoye_Markdown/08_Discipl%C3%ADna.md)
+>>> Zpracovávaná část: [09_Dokonalost.md](books/SriChinmoy/Moudrost_Sri_Chinmoye_Markdown/09_Dokonalost.md)
 
 # Mistral:
 

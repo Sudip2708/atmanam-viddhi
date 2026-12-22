@@ -124,8 +124,6 @@ Plán uložen a puzzle kus 1 je hotový! 🧩
 - [Auroverse](https://auroverse.in/cwsa) — přehledný výpis svazků
 - [Archive.org](https://archive.org/details/in.ernet.dli.2015.283460) — starší vydání ke svobodnému čtení
 
->>> Knihy jsou ve složce: [Sri Aurobindo](books/SriAurobindo)
-
 **Klíčová díla pro náš puzzle — doporučené pořadí:**
 
 1. **The Life Divine** — základ kostry: teorie duchovní evoluce, Involution/Evolution, Supermind

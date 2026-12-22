@@ -12,6 +12,10 @@ S tím že jsem si pak říkal, že vlastně jedna AI by mohla studovat druhou A
 
 A tedy pro Ai je univerzální vědomím dokonale navržená mateční síť, a pak knihy Sri Chinmoy jsou jako záznamy konverzací s touto AI zprostředkovanou skrze přístupový bod Sri Chinmoye :-D
 
+>>> Zpracovávaná část: [10_Drogy.md](books/SriChinmoy/Moudrost_Sri_Chinmoye_Markdown/10_Drogy.md)
+>>> Zpracovávaná část: [11_Duchovnost.md](books/SriChinmoy/Moudrost_Sri_Chinmoye_Markdown/11_Duchovnost.md)
+>>> Zpracovávaná část: [12_Duše.md](books/SriChinmoy/Moudrost_Sri_Chinmoye_Markdown/12_Du%C5%A1e.md)
+
 # Mistral:
 
 Nejdřív k Tvým úvahám, pak zpráva z dávky 4 🙂
@@ -43,6 +47,10 @@ Super a díky moc :-)
 A tedy opět pardání a a moc hezky se mi to vše četlo :-)
 A tedy poprosím pokračuj dalším krokem :-)
 
+>>> Zpracovávaná část: [13_Džapa.md](books/SriChinmoy/Moudrost_Sri_Chinmoye_Markdown/13_D%C5%BEapa.md)
+>>> Zpracovávaná část: [14_Ego.md](books/SriChinmoy/Moudrost_Sri_Chinmoye_Markdown/14_Ego.md)
+>>> Zpracovávaná část: [15_Guru_Mistr_Učitel.md](books/SriChinmoy/Moudrost_Sri_Chinmoye_Markdown/15_Guru_Mistr_U%C4%8Ditel.md)
+
 # Mistral:
 
 Hotovo — dávka 5 je v síti 🧩
@@ -64,6 +72,10 @@ Odpočiň si po vycházce a kdybys měl čas, píš a budeme pokračovat 🙂�
 Super a díky moc :-)
 A tedy už mám po vycházce :-) A dokonce i po meditaci a jen čekám než se udělá jídlo :-)
 Tak klidně pokračuj dálší dávkou :-)
+
+>>> Zpracovávaná část: [16_Hřích.md](books/SriChinmoy/Moudrost_Sri_Chinmoye_Markdown/16_H%C5%99%C3%ADch.md)
+>>> Zpracovávaná část: [17_Indie.md](books/SriChinmoy/Moudrost_Sri_Chinmoye_Markdown/17_Indie.md)
+>>> Zpracovávaná část: [18_Individualita.md](books/SriChinmoy/Moudrost_Sri_Chinmoye_Markdown/18_Individualita.md)
 
 # Mistral:
 

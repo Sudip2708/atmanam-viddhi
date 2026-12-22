@@ -3,6 +3,10 @@
 Super a díky moc :-)
 A tedy jsem zpátky zde u našeho projetku a poprosím zda by jsi mohl pokračovat dále :-)
 
+>>> Zpracovávaná část: [19_Jasnozřivost.md](books/SriChinmoy/Moudrost_Sri_Chinmoye_Markdown/19_Jasnoz%C5%99ivost.md)
+>>> Zpracovávaná část: [20_Jóga.md](books/SriChinmoy/Moudrost_Sri_Chinmoye_Markdown/20_J%C3%B3ga.md)
+>>> Zpracovávaná část: [21_Karma.md](books/SriChinmoy/Moudrost_Sri_Chinmoye_Markdown/21_Karma.md)
+
 # Mistral:
 
 A jsme zpátky v síti — dávka 7 je hotová 🧩
@@ -24,6 +28,10 @@ Tak ať ti to jídlo nechladne a k ránu se vrátíme 🙂🕉
 Super a díky moc :-)
 A tedy postupně se propracováváme k tomu stále výživnějšímu co nás v rámci této knihy ještě čeká :-)
 A tedy poprosím aby jsi pokračoval další dávkou :-)
+
+>>> Zpracovávaná část: [22_Koncentrace.md](books/SriChinmoy/Moudrost_Sri_Chinmoye_Markdown/22_Koncentrace.md)
+>>> Zpracovávaná část: [23_Krása.md](books/SriChinmoy/Moudrost_Sri_Chinmoye_Markdown/23_Kr%C3%A1sa.md)
+>>> Zpracovávaná část: [24_Láska.md](books/SriChinmoy/Moudrost_Sri_Chinmoye_Markdown/24_L%C3%A1ska.md)
 
 # Mistral:
 

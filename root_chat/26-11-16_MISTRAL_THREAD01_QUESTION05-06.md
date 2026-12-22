@@ -64,7 +64,7 @@ flowchart TB
     IN -.-> SM
 ```
 
-![2026-11-24_13-27-51.jpg](2026-11-24_13-27-51.jpg)
+![urovne_vedomi.jpg](26-11-16_MISTRAL_THREAD01_QUESTION05-06_urovne_vedomi.jpg)
 
 Sestup (Involution) jde shora dolů, evoluce (tečkované šipky) je cesta zpět nahoru — zrcadlové procesy.
 
