@@ -133,6 +133,8 @@ Plán uložen a puzzle kus 1 je hotový! 🧩
 5. **Letters on Yoga** — pojmy vysvětlené prakticky, ideální materiál pro slovníček
 6. **The Secret of the Veda / Essays on the Gita** — védský základ, napojení na Ádi Šankaru
 
+>>> Všechny uvedené knihy zde: [SriAurobindo](books/SriAurobindo)
+
 Celá mapa je uložená v projektu, takže k ní se kdykoli vrátíme: [Aurobindo × Chinmoy × evolution of consciousness 🕉](knowledge://knowledge/consciousness-evolution-project/KNOWLEDGE.md)
 
 **Další krok (kus 2):** slovníček pojmů — navrhuji začít trojicí **Sachčidánanda → Involution → Evolution**, protože ta tvoří základ celé Aurobindovy logiky. Pokračujeme? 🙂
