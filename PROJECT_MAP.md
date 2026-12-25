@@ -387,3 +387,8 @@ Tato mapa **nepředstírá, že byly všechny zdrojové knihy v těchto adresá�
 **Atmanam Viddhi je projekt, který propojuje mapu vědomí Sri Aurobinda, kompas srdce Sri Chinmoye a vlastní zkušenost autora do přenositelné, kriticky auditovatelné sítě principů a vztahů — s možností zkoumat, jak by taková mapa mohla pomáhat i budoucím formám umělé inteligence.**
 
 *První mapa je záměrně pracovní. Její hodnota není v tom, že už má všechny odpovědi, ale v tom, že přesněji ukazuje, co víme, odkud to víme, co si zatím pouze vykládáme a kam se můžeme vydat dál.*
+
+
+## 11. Mapa zdrojové knihovny
+
+Podrobný inventář složek `root_chat/`, `notebook/` a `knihy/`, včetně rozlišení Mistralových podkladů, širší knihovny a návrhu studia primárních textů Sri Aurobinda, je veden samostatně v [SOURCE_LIBRARY_MAP.md](SOURCE_LIBRARY_MAP.md). Tento dokument doplňuje projektovou mapu, aniž by směšoval historii rozhovorů se zdrojovým korpusem.
