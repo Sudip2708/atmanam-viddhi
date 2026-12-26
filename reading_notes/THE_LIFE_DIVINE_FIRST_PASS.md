@@ -9,7 +9,8 @@
 - [x] Source metadata and structure checked.
 - [x] Lines 1–780 read and discussed in the conversation preceding this log.
 - [x] Lines 781–900 read and discussed on 2026-12-26.
-- [ ] Continue from line 901.
+- [x] Lines 901–1020 read and discussed on 2026-12-26.
+- [ ] Continue from line 1021.
 - [ ] Complete the first linear pass before redesigning the structure or beginning detailed extraction.
 
 ## Working outline emerging from the opening chapters
@@ -74,3 +75,36 @@ Do not treat this as proof of Vedanta or of universal consciousness. Test it aga
 
 ---
 *Log status: active. Append new dated reading notes in book order; preserve earlier observations rather than silently rewriting them.*
+
+
+## Notes — lines 901–1020
+
+### Chapter IX, *The Pure Existent* (continued)
+
+Aurobindo rejects both human-centred importance and the opposite conclusion that the individual is negligible. He argues that the same infinite reality is wholly present in every being: the difference between an ant-hill and a solar system is not a difference in how much Brahman each receives. Quantity and quality are both inadequate measures of this presence.
+
+He then examines the relation between **Being** and **Becoming**. Pure reason points toward an immutable, timeless and spaceless Existence; experience also presents a real movement of energy and change. Aurobindo considers the view that only movement exists, but argues that movement itself implies the possibility of repose and therefore points beyond itself to Existence.
+
+He also considers the reverse limitation: an experience fixed only on immutable Being can overlook the reality of movement. His proposed resolution is not to abolish either side. Both pure Existence and world-existence are facts of consciousness; the task is to understand their relation. He uses the image of Shiva and Kali to express the inseparability of stable Being and dynamic Force, while warning that even stability/movement and unity/multiplicity are representations of an Absolute that exceeds such oppositions.
+
+The chapter ends by opening the next question: whether Force is merely an unintelligent energy or whether consciousness is its own deeper nature.
+
+### Chapter X, *Conscious Force* (beginning)
+
+Aurobindo starts from the observation that phenomenal existence can be described as Force or energy taking different forms. He presents an ancient Indian account of the five elements as successive modes or modifications of material Force, and explains how this account attempts to connect subtle energy with material forms and sensory experience.
+
+He then introduces the Sankhya account, which distinguishes material principles from Conscious-Soul, and notes that this still leaves the problem of how conscious sensation arises.
+
+Aurobindo accepts Force as a fundamental description of the world but asks whether Force is itself conscious. He argues that Force cannot be something external to Existence or something that appeared from nothing at a moment in time. In the Vedantic and Tantric images he invokes, Shiva and Kali, Brahman and Shakti are inseparable: Force is inherent in Existence and can be at rest or in movement.
+
+He distinguishes the question of **how** movement is possible from the question of **why** it manifests. If Existence and Force are unconscious, he says, one need not posit a purpose behind manifestation. If Existence is conscious, however, the freedom to manifest or remain unmanifest becomes a central problem.
+
+Aurobindo then challenges the narrow identification of consciousness with ordinary waking mental awareness. He argues that waking awareness is only a surface selection from a much wider being, and that brain and bodily organs may be instruments of consciousness rather than its producers. These are claims in his philosophical argument; the examples and empirical implications require independent scrutiny and must not be presented as settled science merely because the text asserts them.
+
+## Updated questions to carry forward
+
+6. What does Aurobindo mean by saying the whole of Brahman is present in each being, rather than distributed in portions?
+7. Does his reconciliation of Being and Becoming preserve both as equally real, or does one ultimately have explanatory priority?
+8. How does the argument move from Force being inherent in Existence to Force being conscious?
+9. Which contemporary scientific findings, if any, genuinely support or challenge his claims about consciousness and the brain? Keep this as a separate research task, not part of the textual first pass.
+
