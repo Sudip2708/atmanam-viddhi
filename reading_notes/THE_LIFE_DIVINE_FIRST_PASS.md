@@ -293,3 +293,69 @@ The user's experiment is closer to the second idea. It treats time not merely as
 
 **Possible connection to the book:** Chapter XV explicitly treats Time and Space as aspects of Conscious-Being's self-extension and considers how a consciousness beyond ordinary mental standpoint might apprehend succession and extension. The user's thought experiment may therefore be a useful independent lens for later comparison, but it must not be retroactively presented as Aurobindo's own argument.
 
+
+
+## Notes — lines 1381–1740
+
+### Chapter XIV, *The Supermind as Creator* (continued)
+
+Aurobindo develops the distinction between mental thought and the supramental **Real-Idea**. In ordinary mentality, being, thought, will, means and result appear divided; an idea may fail to become action, and intention may fail to achieve its result. In Supermind, by contrast, being, knowledge and will are one integrated movement. The Idea is not a detached representation but an effective self-knowledge of Being.
+
+He describes Supermind as an all-comprehensive consciousness that can differentiate without losing unity. The forms it manifests remain expressions of one existence, and their relations are held within a wider harmony.
+
+### Chapter XV, *The Supreme Truth-Consciousness*
+
+Aurobindo presents Truth-consciousness as the ordering self-knowledge through which the One manifests a multiplicity of forms and relations. He then discusses Time and Space as aspects of Conscious-Being's self-extension: Time is considered subjectively, Space objectively. Ordinary mind measures time through events and space through material extension; a higher consciousness is imagined as able to embrace their successions and divisions in a single comprehensive view.
+
+He argues that apparent conflict among parts may be discord only from the limited standpoint of mind, while a wider consciousness sees the relations and harmonies of the whole. This is a central example of his method: he does not deny that conflict is experienced, but interprets it from a proposed more comprehensive level.
+
+The chapter also develops the identity of knower, knowing and known. Mind distinguishes them as practical requirements of its operation; Supermind is said to know them as one reality appearing in different roles. Aurobindo uses the example of a tree and seed to argue that neither can be fully understood as an isolated thing: both are expressions of a wider process and universal existence.
+
+He then explains how a more individualised or **apprehending** movement of consciousness can arise within the comprehensive Truth-consciousness. It establishes practical distinctions between knower and known, soul and nature, and individual centres. At this stage, however, unity is still consciously retained. Avidya, or Ignorance, arises only when the individual standpoint becomes exclusive and loses awareness of the wider whole.
+
+### Chapter XVI, *The Triple Status of Supermind* (beginning)
+
+Aurobindo distinguishes three poises of supramental consciousness:
+1. a primary poise in which unity is dominant and all forms are known as movements of one being;
+2. a secondary poise in which the One manifests and inhabits distinct individual soul-forms while their unity remains fully known;
+3. a tertiary poise in which the individual centre becomes more deeply involved in its own movement and relations, while still retaining the foundation of unity.
+
+These are not presented as three separate realities or successive historical periods, but as different ways the same Truth-consciousness can hold and enjoy unity and multiplicity. Aurobindo argues that the different Vedantic emphases on absolute unity, qualified unity and difference each preserve part of the truth, but become one-sided when they deny the validity of the other experiences.
+
+### Chapter XVII, *The Divine Soul* (opening)
+
+Aurobindo begins to describe the life of a soul that experiences unity without losing the joy of individual and relational existence. Such a being would know itself as one with the Divine and with other beings, while still enjoying distinct relations, forms of knowledge, will, love and delight. Difference would be real as a mode of relation, but not experienced as absolute separation or opposition.
+
+### Chapter XVIII, *Mind and Supermind* (beginning)
+
+Aurobindo turns to the missing connection between the supramental truth and our ordinary human condition. He argues that Mind, Life and Body are not alien to the divine reality; they are subordinate principles that have become limited through separation from the wider Truth-consciousness.
+
+He characterises Mind by its power to measure, delimit, distinguish and treat parts as if they were independent wholes. This power is useful and necessary for practical dealings, but becomes the source of Ignorance when the mind mistakes its limited standpoint for the whole truth.
+
+He distinguishes:
+- **free or divine delimitation**, in which forms are distinguished while their unity with the whole remains known;
+- **Avidya**, in which the individual consciousness becomes exclusively identified with one form, moment, place or standpoint and forgets the wider reality.
+
+The chapter traces this exclusive identification through bodily, vital and mental standpoints. Even a more reflective or abstract mind remains limited if it takes its own separate perspective as the centre of reality. The proposed recovery occurs when Mind becomes receptive and instrumental to the Truth-consciousness rather than trying to operate as an independent knower.
+
+**Important distinction:** Aurobindo's descriptions of Supermind, divine soul and Avidya belong to his metaphysical and spiritual model. They should not be equated automatically with established psychological or neuroscientific categories.
+
+## Further candidate connections
+
+- **Differentiation without division:** the three poises of Supermind make this more precise. Individuality need not be identical with egoic separation; a distinct centre may, in Aurobindo's model, remain conscious of its unity with all.
+- **Time and manifestation:** Aurobindo's account of Time and Space provides a direct textual point of comparison for the user's independent thought experiment about time and the disappearance of distinctions. The comparison remains open; stopping temporal succession does not by itself prove the disappearance of spatial form or consciousness.
+- **Mind as a useful but partial instrument:** the distinction between delimitation and ignorance suggests that differentiation itself is not necessarily the error. The error arises when a limited perspective forgets its dependence on the whole.
+
+## Updated reading status
+
+- [x] Lines 1–780 read and discussed earlier; opening-chapter notes backfilled above from the preserved first-pass outline.
+- [x] Lines 781–900 read and discussed on 2026-12-26.
+- [x] Lines 901–1020 read and discussed on 2026-12-26.
+- [x] Lines 1021–1260 read and discussed on 2026-12-26.
+- [x] Lines 1261–1380 read and discussed on 2026-12-26.
+- [x] Lines 1381–1500 read and discussed on 2026-12-26.
+- [x] Lines 1501–1620 read and discussed on 2026-12-26.
+- [x] Lines 1621–1740 read and discussed on 2026-12-26.
+- [ ] Continue from line 1741.
+- [ ] Complete the first linear pass before redesigning the structure or beginning detailed extraction.
+
