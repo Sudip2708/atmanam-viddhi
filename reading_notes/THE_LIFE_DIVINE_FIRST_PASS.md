@@ -791,3 +791,60 @@ The user proposes that determinism and freedom need not be opposites if they ope
 - [x] Book Two, Part I, Chapter III, opening, lines 3101–3120 read and discussed.
 - [ ] Continue from line 3121.
 - [ ] Complete the full book before redesigning the structure or beginning detailed extraction.
+
+
+## Notes — lines 3121–3240
+
+### Book Two, Part I, Chapter III, *The Eternal and the Individual* (continued and conclusion)
+
+Aurobindo develops the claim that unity and individual differentiation are not mutually exclusive.
+
+- The individual can enter a conscious unity with the world-being without erasing individual expression. In what he calls an active or waking union, the individual remains a distinct centre of experience while recognising other beings as selves of the same deeper Self.
+- Aurobindo distinguishes an exclusive absorption in undifferentiated unity from a fuller participation in unity that also embraces cosmic life and differentiated relations. He does not regard the first as invalid, but argues that it need not be the sole or final aim.
+- The liberated individual and the cosmos mutually include one another in spiritual experience: “the world in me, I in the world.” This is not a literal claim about physical containment; it describes a transformed spiritual and psychological consciousness.
+- The true individual is not a sealed, self-separating ego. Aurobindo describes it as a conscious power or expression of the Eternal, whose essential relation to other individuals is mutuality founded on unity.
+- The chapter examines the apparent contradictions between Absolute and relative, One and Many, individual and universal. Aurobindo argues that mental reasoning makes them irreconcilable by treating its practical distinctions as ultimate divisions. He does not simply reject logic: he argues that its law of contradiction applies within a defined field, respect and point of view, and cannot be indiscriminately extended to the whole of reality.
+- He insists that apparently contrary truths may each express a valid aspect of a more comprehensive reality. The task is not to accept contradiction carelessly, but to discover the wider relation that makes the aspects intelligible together.
+- Aurobindo identifies three terms of existence — **Transcendent, Universal and Individual** — and says each secretly contains the others. The individual is crucial to the evolutionary manifestation because it can become conscious of its unity with the Transcendent and universal and transform its life accordingly.
+- The purpose of manifestation, in Aurobindo's metaphysical account, is not the eventual annihilation of individual and cosmic existence, but their transformation and fuller relations through the unfolding of divine consciousness.
+
+This completes Chapter III in the current first-pass reading.
+
+### Chapter IV, *The Divine and the Undivine* — opening
+
+The next chapter begins by introducing the problem of how the Divine can be present in all beings and yet remain untouched by the limitations, suffering and apparent imperfections of worldly existence. The opening quotations and initial framing point toward the relation between the inner Self and the conditions of surface life. The chapter's argument has only just begun in this reading segment and should not yet be summarised as a whole.
+
+## User's own reflection — attention as the direction of freedom (2026-12-26)
+
+**V — Vlastní perspektiva / philosophical model**
+
+The user extends the freedom-within-determinism model by identifying **attention** as its immediate steering capacity.
+
+- From the human point of view, freedom begins in where attention is directed and how the present moment is experienced. Attention is not merely passive reception; it helps shape which aspects of a situation become salient and how the person participates in it.
+- From the wider, cosmic point of view proposed by the user, what individual beings attend to and enact becomes part of the direction in which the whole continues to unfold. The universe's further development is not pictured as wholly separate from the activity of its individual expressions.
+- The user therefore proposes a bridge from inner freedom to outward life: attention influences experience; experience informs action; action becomes part of the next situation and its consequences. This is a philosophical/metaphysical model, not an established scientific mechanism by which the universe responds to an individual's attention.
+- Freedom is not measured only by the number of available options. It can also be the felt and deliberate willingness to walk a path as one's own, even when external circumstances leave no alternative or cannot be controlled.
+- Trust can reduce the exhausting habit of mentally rehearsing every possible future. This does not mean abandoning prudence: the user explicitly retains **obezřetnost** (careful awareness and sensible preparation) while loosening chronic anticipatory fear.
+- The compass points toward the heart: attention guided by love, trust and what is essential. The user's image of a tiny black hole in the spiritual heart represents an inward passage or threshold: one must be willing to enter, let go and be carried through to a wider mode of being. It is a spiritual metaphor, not a physical claim about black holes.
+- The user's proposed deepest freedom is therefore not control over every event, but a trust-based orientation that can consciously participate in the unfolding without being ruled by every external condition.
+
+**Possible conceptual sequence to test later:** attention → salience/interpretation → inner experience → response/action → changed relations and consequences → new conditions for attention. In the user's metaphysical framing, this sequence is also one way the universal whole comes to express and develop itself through its individual centres.
+
+**Open questions**
+1. Does attention create freedom, reveal a freedom already present, or train the capacity to exercise it?
+2. What distinguishes heart-directed attention from wishful thinking, selective perception or confirmation bias? How can the model preserve honest contact with unwelcome facts?
+3. How does trust remain compatible with practical risk assessment and responsibility?
+4. Is the cosmic “response” to individual attention best understood as literal metaphysical interaction, as the ordinary causal influence of actions, or as a combination within the user's framework? These interpretations should remain distinct until examined.
+5. How does the heart-as-threshold metaphor relate to the earlier distinction between ego, individual self and psychical being without collapsing their meanings?
+
+## Updated reading status — 2026-12-26
+
+- [x] Book One, Chapters I–XXVIII, completed in the first linear pass.
+- [x] Book Two, Part I, Chapter I, lines 2641–2760 read and discussed.
+- [x] Book Two, Part I, Chapter I, lines 2761–2880 read and discussed.
+- [x] Book Two, Part I, Chapter II, lines 2881–3000 read and discussed.
+- [x] Book Two, Part I, Chapter II, lines 3001–3100 read and discussed.
+- [x] Book Two, Part I, Chapter III, lines 3101–3240 read and discussed.
+- [x] Chapter III, *The Eternal and the Individual*, completed.
+- [ ] Continue Chapter IV, *The Divine and the Undivine*, from line 3241.
+- [ ] Complete the full book before redesigning the structure or beginning detailed extraction.
