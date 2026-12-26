@@ -230,3 +230,66 @@ He then describes Supermind as a power that both develops what is implicit and i
 - [ ] Continue from line 1381.
 - [ ] Complete the first linear pass before redesigning the structure or beginning detailed extraction.
 
+
+
+## Backfill — opening chapters I–VI (lines 1–780)
+
+**Status of this backfill:** these chapters were read and discussed before this diary file was created. The notes below reconstruct the first-pass outline preserved from that discussion; they are less granular than the later line-by-line entries. They are intentionally marked as provisional and should be checked against the text during a later review rather than treated as a fresh close reading.
+
+### Chapter I, *The Human Aspiration*
+
+Aurobindo begins with the distinctive human drive to exceed present limits: the search for truth, freedom, happiness, mastery and perfection. Human beings are not satisfied with merely adapting to their current condition; they imagine and pursue forms of existence beyond it. Aurobindo interprets this aspiration as a possible sign of a further evolutionary movement, not simply as a collection of unrelated desires.
+
+### Chapter II, *The Two Negations*
+
+The chapter examines two apparently opposed refusals:
+- materialism, which accepts only the physical or externally verifiable order and rejects spiritual reality;
+- ascetic or otherworldly spirituality, which may treat the world as an obstacle or something to be escaped.
+
+Aurobindo's project is to avoid accepting either negation as the whole truth. He seeks a spiritual account that can affirm both the transcendent and the manifested world.
+
+### Chapter III, *The Two Negations — The Refusal of the Ascetic*
+
+The argument turns more closely to the spiritual rejection of life. Aurobindo examines the attraction of liberation from the changing world and asks whether this requires treating manifestation as ultimately unreal or worthless. The larger question is whether spiritual realisation can transform life rather than merely withdraw from it.
+
+### Chapter IV, *Reality Omnipresent*
+
+Aurobindo begins to formulate a reality that is both transcendent and present in the world. The One cannot be reduced either to the changing multiplicity or to a remote absolute that has no meaningful relation to it. The chapter develops the need to understand immutable Being and dynamic manifestation together.
+
+### Chapter V, *The Destiny of the Individual*
+
+The individual is considered in relation to the universal and the transcendent. Unity should not automatically mean the erasure of individuality. The question becomes how individual existence can be real as an expression or centre of the wider reality without becoming an absolutely separate entity.
+
+### Chapter VI, *Man in the Universe*
+
+Humanity is situated within a larger evolutionary movement. Matter, Life and Mind are treated as successive terms in a development that may not be complete. Aurobindo introduces the possibility of a further principle, Supermind, through which the limitations of mental consciousness could be exceeded.
+
+### Chapter VII, *The Ego and the Dualities* (opening movement, continued in the later entry)
+
+The initial discussion of ego and duality asks how limited individual consciousness comes to experience reality through opposing pairs and partial standpoints. The chapter's conclusion is summarised in the existing entry for lines 781–900.
+
+**Opening arc — provisional synthesis:** the first movement of the book establishes the problem Aurobindo will pursue: can we affirm the world and the individual while also affirming an ultimate unity that exceeds both? The early chapters prepare the need for an intermediate principle capable of relating transcendent unity to temporal, spatial and individual manifestation.
+
+---
+
+## User's independent thought experiment — time, differentiation and unmanifest reality (2026-12-26)
+
+**Classification:** V — user's own perspective; H — speculative thought experiment. This is not a claim attributed to Aurobindo and not a statement of established physics.
+
+The user imagines progressively slowing time until it stops completely. In the thought experiment, the result is not merely a motionless physical scene. At complete cessation, all changes and relations that allow distinctions to be perceived would disappear: before/after, movement/rest, solid/fluid/gas as experienced through ongoing processes, and the contrasts through which forms are recognised. What remains in the user's metaphysical picture is an undifferentiated, unmanifest original consciousness or infinite potential, which could be experienced consciously or unconsciously depending on the level of realisation.
+
+A useful conceptual distinction emerged in discussion:
+- **A frozen world:** objects and relations remain, but no change occurs.
+- **A world in which the conditions of differentiation have disappeared:** the very relations by which separate forms are distinguished no longer obtain.
+
+The user's experiment is closer to the second idea. It treats time not merely as a clock or measure, but as a condition of manifestation, succession and distinguishable process. In this image, the cessation of time symbolises the dissolution of differentiated manifestation back into an unmanifest ground.
+
+**Questions for later examination:**
+1. Does stopping time logically imply the disappearance of spatial distinctions and forms? This does not follow automatically; it is an additional premise of the thought experiment.
+2. Is time a necessary condition of all differentiation, or only of change and succession? Spatial distinction may be conceivable without temporal change.
+3. Does an absence of observable change imply an absence of reality, experience or consciousness? No such inference is established by the thought experiment.
+4. Is the proposed unmanifest consciousness a metaphysical interpretation, a contemplative image, or something the user wishes to investigate as a model? Keep these possibilities distinct.
+5. How does this image compare with Aurobindo's distinction between timeless/spaceless self-concentration and manifestation in Time and Space? Compare only after the relevant chapters have been read more fully.
+
+**Possible connection to the book:** Chapter XV explicitly treats Time and Space as aspects of Conscious-Being's self-extension and considers how a consciousness beyond ordinary mental standpoint might apprehend succession and extension. The user's thought experiment may therefore be a useful independent lens for later comparison, but it must not be retroactively presented as Aurobindo's own argument.
+
