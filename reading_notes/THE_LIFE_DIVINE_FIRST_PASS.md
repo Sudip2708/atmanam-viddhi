@@ -11,7 +11,8 @@
 - [x] Lines 781–900 read and discussed on 2026-12-26.
 - [x] Lines 901–1020 read and discussed on 2026-12-26.
 - [x] Lines 1021–1260 read and discussed on 2026-12-26.
-- [ ] Continue from line 1261.
+- [x] Lines 1261–1380 read and discussed on 2026-12-26.
+- [ ] Continue from line 1381.
 - [ ] Complete the first linear pass before redesigning the structure or beginning detailed extraction.
 
 ## Working outline emerging from the opening chapters
@@ -180,5 +181,52 @@ He presents this as a way to interpret evolutionary development through a Vedant
 - [x] Lines 901–1020 read and discussed on 2026-12-26.
 - [x] Lines 1021–1260 read and discussed on 2026-12-26.
 - [ ] Continue from line 1261.
+- [ ] Complete the first linear pass before redesigning the structure or beginning detailed extraction.
+
+
+
+## Notes — lines 1261–1380
+
+### Chapter XIII, *The Divine Maya* (continued)
+
+Aurobindo asks how the apparent regularity and lawfulness of the world arise. If Force is understood as an expression of Existence-Consciousness, then the laws and stable patterns of the world must, in his account, express an inherent self-knowledge of that Consciousness. He calls the formative power that selects and shapes finite forms out of infinite possibility **Maya**.
+
+He distinguishes a lower, mental Maya from a higher, supramental Maya:
+- In the mental mode, the individual experiences itself as separate and assumes that it is not inseparably one with the whole.
+- In the higher mode, each and all coexist in an indivisible unity: differentiation remains, but separation is no longer mistaken for the ultimate truth.
+
+He argues that Mind is an intermediate instrument in the descent and ascent of consciousness, not the ultimate creator of the universe. He contrasts ordinary mental ideas, which are partial and reconstructive, with a **Real-Idea** or supramental Truth-consciousness that knows and manifests its truth directly.
+
+The chapter presents a threefold order: an underlying Reality, an ideal or harmonised truth of that Reality, and the phenomenal forms through which it expresses itself. Mind is described as seeking knowledge through representations and partial syntheses, whereas the supramental principle is said to possess a direct and comprehensive knowledge of what it manifests.
+
+### Chapter XIV, *The Supermind as Creator* (beginning)
+
+Aurobindo introduces Supermind as the intermediary principle between the indivisible One and the flux of the Many. It is not simply an enhanced human intellect. He calls it **Truth-consciousness**: a mode in which knowledge and effective force are united, and in which the truth of a thing, its expression and its action remain in harmony.
+
+He describes two complementary operations:
+- a comprehensive or pervading knowledge close to knowledge by identity;
+- a projecting or apprehending knowledge that makes differentiation and objective cognition possible.
+
+Supermind is presented as the link between pure unity and mental multiplicity. It can manifest the Many without losing the One, and differentiate without dividing. Aurobindo argues that Mind analyses and synthesises partial aspects but cannot grasp the whole in its essential unity; Mind is therefore a preparatory stage, not the final form of knowledge.
+
+He then describes Supermind as a power that both develops what is implicit and involves what is to be developed. Creation is presented as a movement between two poles in which Spirit and Matter each hold possibilities that become explicit through evolution.
+
+**Important boundary:** all of this is Aurobindo's metaphysical model. Terms such as Supermind, Truth-consciousness and Real-Idea should not be equated without argument with current scientific concepts such as intelligence, information processing or physical law.
+
+## Questions emerging from this section
+
+10. Does Aurobindo's higher Maya preserve the reality and value of individual difference, or does it subsume difference into unity in a way that needs further clarification?
+11. What is the precise distinction between ordinary mental representation and the claimed supramental knowledge by identity?
+12. Is Supermind functioning as an explanatory principle, a spiritual experience, a metaphysical postulate, or several of these at once?
+13. How does the idea of differentiation without division relate to the candidate principle that apparent opposites may be integrated through a deeper relation?
+
+## Updated reading status
+
+- [x] Lines 1–780 read and discussed in the preceding conversation.
+- [x] Lines 781–900 read and discussed on 2026-12-26.
+- [x] Lines 901–1020 read and discussed on 2026-12-26.
+- [x] Lines 1021–1260 read and discussed on 2026-12-26.
+- [x] Lines 1261–1380 read and discussed on 2026-12-26.
+- [ ] Continue from line 1381.
 - [ ] Complete the first linear pass before redesigning the structure or beginning detailed extraction.
 
