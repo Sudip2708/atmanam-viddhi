@@ -7,12 +7,12 @@
 ## Reading status
 
 - [x] Source metadata and structure checked.
-- [x] Lines 1–780 read and discussed in the conversation preceding this log.
-- [x] Lines 781–900 read and discussed on 2026-12-26.
-- [x] Lines 901–1020 read and discussed on 2026-12-26.
-- [x] Lines 1021–1260 read and discussed on 2026-12-26.
-- [x] Lines 1261–1380 read and discussed on 2026-12-26.
-- [ ] Continue from line 1381.
+- [x] Lines 1–780 read and discussed in the conversation preceding this log; the initial notes are a less detailed reconstruction to be refined on the second pass.
+- [x] Lines 781–3360 read and discussed in the first linear pass.
+- [x] Book One, Chapters I–XXVIII, completed.
+- [x] Book Two, Part I, Chapters I–III, completed.
+- [x] Book Two, Part I, Chapter IV, *The Divine and the Undivine*, begun through line 3360.
+- [ ] Continue from line 3361.
 - [ ] Complete the first linear pass before redesigning the structure or beginning detailed extraction.
 
 ## Working outline emerging from the opening chapters
