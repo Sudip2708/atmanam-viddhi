@@ -232,61 +232,224 @@ ted ycelou knihou a ne ty jednotlivé části které jsou pak ve složce kde je 
 
 # Claude:
 
+Dobře, vezmu celý soubor Moudrost.md. Nejdřív se podívám, jak je velký.
 
+První průchod Moudrostí mám, ale jen **ukázkový**: úvod a ze 73 témat rozsah, začátek a konec. Je to zhruba desetina textu nebo méně.
 
-# Dotaz:
+**Lexikon kostru opravdu nabízí**, hesla jsou hotové uzly. Jenže jsou řazená podle abecedy, takže vazby mezi nimi se musí teprve najít. Zkusil jsem je seskupit (moje volba, ne autorova):
 
+- **Kdo jsem:** Duše, Tělo, Mysl, Ego, Vědomí
+- **Co mnou hýbe:** Touha, Aspirace, Strach, Pochybnost, Víra, Volba
+- **Praxe:** Koncentrace, Meditace, Modlitba, Džapa, Čistota, Disciplína
+- **Vztah:** Odevzdání, Láska, Milost, Vděčnost, Guru
+- **Velký oblouk:** Utrpení, Karma, Smrt, Znovuzrození
+- **Cíl:** Realizace, Osvícení, Samádhí, Nirvána
+- **Život ve světě:** Služba, Náboženství, Sex, Vegetariánství, Drogy
 
+Nejobsáhlejší jsou Znovuzrození, Smrt a Guru, každé má kolem 9 až 10 tisíc slov.
 
-# Claude:
+**Co je tu jinak než u Aurobinda**
 
+Odpovědi míří na konkrétního tazatele a někdy výslovně na vlastní žáky. Kartička by proto měla uchovat i otázku a rozlišit „popis, jak to je“ od „rady pro toho, kdo jde touto cestou“. A někde odpovědí je celý příběh, ten bych nerozebíral.
 
+Jeden most se ukázal hned. Aurobindo říká, že reagovat bolestí je do velké míry zvyk. Chinmoy v oddíle o utrpení má velblouda, který žvýká trní, až mu krvácí tlama, a jde pro další. Myslím, že tohle si droid zapamatuje líp než celý výklad o rase, a výklad mu zase řekne, proč velbloud nemusí trnům vzdorovat silou.
 
-# Dotaz:
+**K tvé otázce na dva průchody:** tady bych je ponechal, ale druhý může být úplný. Celá kniha vychází na 9 až 12 dávek, což je na rozdíl od The Life Divine dosažitelné.
 
-
-
-# Claude:
-
-
-
-# Dotaz:
-
-
-
-# Claude:
-
-
-
-# Dotaz:
-
-
-
-# Claude:
-
-
+Začal bych skupinou kolem utrpení, protože tam už máme s čím srovnávat. Nebo tě to táhne spíš k odevzdání?
 
 # Dotaz:
 
+Super a tedy tak trochu postup nechám na tobě - já tuto knihu mám jako audi a naposlouchanou tolikrát že ji skoro znám na zpaměť 🙂 a ted yo to více by mě zajímalo i pozorovat tebe jak budeš postupovat  a podlečeho řadit prioritu při jejím zpracování a ted ymáš ode mě zelenou ohledně jí si sám plánovat další kroky :-)
 
+takže něco si vyber a můžeš pokračovat :-)
 
 # Claude:
 
+Začnu utrpením, protože tam mám s Aurobindem s čím srovnávat, a přiberu Problémy, Strach a Odevzdání, abych viděl nejen potíž, ale i to, co s ní Chinmoy dělá. Přečtu ty čtyři oddíly celé.
 
+Přečetl jsem všechny čtyři celé, asi 8 tisíc slov. Vybíral jsem podle toho, kde se dá porovnávat s Aurobindem a kde jeden pojem vede k dalším.
+
+**Nejhezčí shoda**
+
+Aurobindo popisuje bolest a stažení se jako obranu omezené bytosti před tím, co pokládá za cizí. Chinmoy říká, že se bojíme, protože se cítíme oddělení, a že strach vyhání jedině rozšíření vědomí. To je tentýž uzel, jednou jako mapa a jednou jako návod, kudy ven.
+
+**Síť tu má smyčku**
+
+Strach brání odevzdání a odevzdání odnímá strach. Ze smyčky se nevystoupí silou, Chinmoy do ní vchází láskou a dětskou důvěrou. Takovou vazbu by žádný abecední lexikon neukázal.
+
+**Zdánlivý rozpor**
+
+V Problémech neštěstí posiluje a učí. V Utrpení ale odmítá, že by nás každé utrpení přibližovalo k cíli. Čtu to tak, že cenu nemá bolest sama, nýbrž to, co s ní člověk udělá. A dodává, že trápení nemusí být naše vina. To bych na kartičce nevynechal, jinak by z velblouda droid udělal výčitku každému, kdo trpí.
+
+**Kde bych byl s droidem opatrný**
+
+Chinmoy varuje, že odevzdat se člověku jen proto, abych ho uspokojil, je obrovský omyl. Zároveň svým žákům říká, že Mistrova vize je bezchybná. To druhé platí uvnitř vztahu s realizovaným Mistrem. Stroj, který by si z toho vzal „věř víc než sobě“ bez téhle podmínky, by poslechl kohokoli, kdo se za mistra prohlásí. Kompas proto potřebuje vědět i to, *komu* a *za jakých okolností* byla věta řečena.
+
+**Jak budu řadit dál**
+
+Plné čtení se vyplatilo: ukázka mi dala velblouda, ale podmínky a výjimky byly až uvnitř. Jako další bych vzal Karmu a pak Znovuzrození, na dvě dávky. Znovuzrození je s 10 tisíci slovy největší heslo a máme k němu Aurobindův přísně filozofický výklad, takže uvidíme, co k němu přidá vyprávění. Stačí napsat „pokračuj“.
 
 # Dotaz:
 
+Super a parádní a díky moc :-)
+a už je i vidět jak postupně vyplouvají prvky které aby bylo možné řádně pochopit a dát do správných souvislostí je potřeba více uzlů.
 
+kd jen stručně moje vysvětlení obou věcí je že to co se týká utrpení tak na jednu stranu je nezbytné v tomto procesu, ale není nezbytné z pohledu že pokud nebudeme trpět nebudeme dělat pokrok - ted yjinými slovy, kdyby byli podmínky lepší nemuseli bychom trpět a stejně bychom dělali pokrok - nebo ještě jinak, pokud bude nějaká budoucnost kde bude ideálnější společnost tak utrpení jak ho známe dnes zcela zmizí protože lidé neb udou dělat tolik věcí skrze které budou trpět a přes to budou dělat pokrok - tedy utrpení jako takové není rozhodující faktor a ani podmínka pokroku, ale záíroveň je nevyhnutelný a přirozený v současné době :-)
+
+A tedy co se týká vztahu mistra a žák - tak toto je kategorie sama pro sebe kde se nedá paušualizovat, protože uloha Chinmoye je na jednu stranu vůči vnějšímu světu, kde se snaží nabzet svojí službou to co má, ale stejně tak důležité je jeho práce s žáci, kteř v něj mají důvěru a přichází za ním pro pomoc na jejich cestě - etdy zde je to jiná úroveň, kde chinmoy poukazuje na optimálnívnitnří nastavení které by měl žák dosáhnout a nebo se snažit dosáhnout, proávě proto aby překonal problémy tovřené myslí - a ted yzde je i potřeba určité opatrnosti aby se tyto instrukce které patří vyloženě žákům nepletli s těma všeobecnýma, protože je to něco co má malinko jiné priority a pravidla :-)
+
+A etdy to je vše co se postupně bude vyplnovat s dalšími uzly a tedy chce to ze začátku trochu trpělivoat  - a ted yi ideální když to takto budeš vypisovat a já ti k tomu mohu takto něco krátce dopsat z mého pohledu .-)
+
+Ale jinak super a s výsledkem jsem moc spokojený a ted ypoprosím pokračuj :-)
 
 # Claude:
 
-
+Díky, tvoje dvě upřesnění si beru do kartiček jako tvůj hlas: utrpení dnes k cestě patří, ale není jejím motorem, a pokyny žákům se nesmějí slít s radami pro všechny. Pokračuju Karmou a Znovuzrozením.
 
 # Dotaz:
 
-
+Super a díky moc .-)
+A tedy opět se nám povedlo vyčerpat free kredit a ted yopět už je zase obnovený, a tak můžeme navázat a pokračovat dále :-)
 
 # Claude:
 
+Navazuju: zbývají mi poslední dvě části Znovuzrození ze šesti.
 
+Obě hesla mám přečtená celá.
+
+**Stejná věc, jiný druh poznání**
+
+Aurobindo znovuzrození opatrně odvozuje z podmínek. Chinmoy ho na jednom místě nazývá nepopiratelným faktem a jinde říká, že rozumem se jeho zákony pochopit nedají. To první je úvaha, to druhé svědectví, a kartička by to měla rozlišit, aby droid neměnil jedno v druhé.
+
+**Kde se potkávají**
+
+Podle Chinmoye si duše z každého života odnáší podstatu zážitků, ne mysl ani vitálno. To sedí s Aurobindovým obrazem psychické bytosti, která roste ze zkušeností.
+
+**Uzel k dořešení**
+
+V jedné odpovědi Chinmoy říká „duše nebo psychická bytost“ a že zůstává nezměněna. Jinde říká, že psychická bytost je *uvnitř* duše a roste jako dítě. Nejspíš v první odpovědi mluví volněji a v druhé rozlišuje, ale to je můj výklad. Jak to vnímáš ty?
+
+**Karma**
+
+Zákon platí pro každého a zároveň ho může překonat meditace, Milost a obrácení se k duši. A ne každé utrpení je dluh z minulosti, což potvrzuje to, co jsme viděli v Utrpení. Přes obě hesla se vine refrén, že minulost je prach. To bych dal ke kompasu: i když se mluví o minulých životech, střelka ukazuje dopředu.
+
+**Co dál**
+
+Teď bych vzal Smrt, protože se Znovuzrozením tvoří jeden celek a má skoro 10 tisíc slov.
+
+Ještě jedna praktická věc: kredit už nám dvakrát došel a kartičky z Moudrosti zatím žijí jen v tomhle rozhovoru. Než půjdu na Smrt, můžu je uložit do krátkého souboru, i s tvými poznámkami. Stojí to málo a příště by se z něj dalo pokračovat bez nového čtení. Mám?
+
+# Dotaz:
+
+SUper a díky moc :-)
+A tedy souhlas a ideálně kdyby jsi mi vytvořil nějaký zipkdy by bylo vše to co sem ti dal plus to co nově vytváříš a třeba i podněty kde by jsi měl nějakou předávačku - s tím že kopie chatů si držím u sebe takže ty jsem schopný pak předat a tedy jde o to aby v tom zipu bylo všecho potřené tak aby jsme pak mohli navázat a pokračovat v případných dalších vláknech - a tedy tím si uděláme kotvu, a pak můžeme klidně ještě chvilku pokračovat tady a uvidíme, kam nás to zavede :-)
+Ale je určitě dobré alespoň zatím jen vymyslet jak by měl vypadat tento předávací zip a co vše by v něm mělo být tak aby se ti pak dobře navazovalo a měl jsi tam vše co je potřeba :-)
+
+# Claude:
+
+Udělám to rovnou: sepíšu předávku a kartičky a zabalím je spolu s tím, co jsi mi dal.
+
+Kotva je hotová v souboru **predavka projekt** (zip). Obsahuje:
+
+- **00_PREDAVKA.md:** o projektu, o tobě jako vypravěči a kamarádovi, co je opravdu přečtené a co jen ze vzorku, a další kroky.
+- **nove/:** kostru The Life Divine a kartičky z dosavadního čtení, i s tvými dvěma poznámkami.
+- **puvodni/:** to, co jsi mi dal, včetně záznamu z notebooku.
+
+V novém vlákně zip nahraj a napiš třeba: „Přečti 00_PREDAVKA.md a soubory, na které odkazuje, a navážeme.“ Nemusí se tím číst všechno znovu, a to šetří nejvíc kreditu. Kopie chatů, které si držíš, přidej, jen když z nich budeš něco konkrétního potřebovat.
+
+Část o tobě si prosím projdi. Psal jsem ji já podle toho, co jsem z našeho povídání pochytil, takže co nesedí nebo tam nechceš mít, přepiš.
+
+Až budeš chtít, můžeme pokračovat oddílem Smrt. A pořád mě zajímá, jak vnímáš rozdíl mezi duší a psychickou bytostí.
+
+# Dotaz:
+
+Super a parádní a tedy nyní můžeme pokračovat dále s tím že tedy všechny změny dělej v tomto souboru a tedy až bude vlákno hodně douhé poprosím tě znovu o jeho obsah a s ním pak přejdeme do nového vlákna :-)
+
+Takže moc parádní a nyní můžeme pokračovat dále podle plánu :-)
+
+A tedy cose týká duče a psychycké bytosti - tak duči bych viděl jako reprezentaci individuálního vědomí - take proto se dá říci že duši obsahuje vše, ať živé či neživé, je to objekt který repreznetuje oddělenou část univerzálního vědomí. Kdežto psychycká bytost je trochu jako schopnost která umožňuje práci v složitějšch strukturách kdy vědomí je už schopné obrátit pozornost vůči svému zdroji a tedy psychycká bytost je něco jako prostředek který nese všechny tuto složitější strukturu a umožnuje ji se dále vyvýjet v tomto seberetrospektivním a sebehledajícím procesu :-)
+
+Ale to je tedy jen moje jedna z mnoha interpretací, a jak Aurobindo, tak i Chninmoy se tomuto také dále věnují, takže tato otázka se sama zodpoví časem tím jak budeš mít více zpracovaných dat :-)
+
+# Claude:
+
+Díky, tvůj pohled na duši a psychickou bytost zapíšu pod tvým jménem. Teď přečtu celý oddíl Smrt.
+
+Smrt mám přečtenou celou a kartičku i s tvým pohledem na duši jsem doplnil do souboru **predavka projekt**.
+
+Nejvíc mě zaujalo, že smrt je tu dvojí věc. Pro většinu lidí je to ložnice po dni v obývacím pokoji, zasloužený odpočinek. Pro toho, kdo usilovně hledá, je to překážka, protože přeruší běh a v příštím dětství se na něj dlouho zapomene. Není to rozpor, spíš záleží, kdo se ptá a kam jde. To je přesně tvoje opatrnost se žáky a ostatními.
+
+Pro kompas je tu podle mě nejkrásnější rada, jak být u umírajícího: nepřinášet mu svou víru, ale posílit tu jeho. Kdo věří v Krista, tomu číst z Bible, i když sám jdeš jinudy. Kdyby si droid z celé knihy odnesl jen tohle, neudělal by špatně.
+
+A jedno rozlišení jsem do kartičky přidal. V oddíle se střídá učení, osobní zkušenost (sestra, matka) a hodně konkrétní tvrzení, třeba o znameních na čele. Síť by je neměla vážit stejně, a to poslední bych sám za ověřené nevydával.
+
+K tvé duši a psychické bytosti: tvoje „duši má všechno, ale psychická bytost nese ten složitější vývoj“ má blízko k tomu, jak Aurobindo rozlišuje skrytou jiskru přítomnou všude a psychickou bytost, která z ní evolucí vyrůstá.
+
+Další na řadě je Guru a vztah mistra a žáka, kde bude to oddělování hlasů potřeba nejvíc. Ale je Štědrý den, takže klidně i jen tak posedíme. 🎄
+
+# Dotaz:
+
+Super a díky moc :-)
+
+A tedy stále se dostáváme k tomu že je potřeba rozlišovat které věci jsou všeobecné a které platné k dané situaci.
+
+To je jedna z věcí která u Chinmoye je navíc potřeba, kde velká část zápisů jeho myšlenek vychází z realných situací a záznamů kdy se někdo gudua na něco psal a gdy mu gudru odpovídal a tedy je v tom směs nejen univerzálního pohledu ale často i přihlédnutí ke konkrétní situaci tazatele a tedy v tu chvíli pak je zde něco jako optlimalizovaná odpověď pro danou situaci která v jiné situaci by mohla znít jinak, podle potřeb tazatele - a ted yto platí i na vstah mistr - žák - kdy žáci jsou duše které chtěli naplno využít fizickou přítomnost svého guru k maximálnímu postupu, tedy jsou v pomyslné roli vrcholového sportovce a guru v roli trenéra, a tedy je velký rozdíl mezi tím co budeme chtít a radit vrcholovéu sportovsi a co normálnímu člověku kerý sport dělá jen pro vlastní zábavu 🙂 A tedy toto je v případě Chinmoye potřeba také zvažovat - a je to jedna z věcí proč Chinmoy je pro AI více složitější na uchopení než Aurobindo, právě v tom že Aurobndo představuje univerzální charakter a Chinmoy tento univerzální charakter pak přetavuje do konkrétních situací a stavů - tedy je tím kdo ho používá v mnoha různých situacích a to se pak obtiskává i do jeho děl, kde je toto potřeba na jednu stranu umět rozlišovat, a hedat ty jemné nuance a tedy vnímat i to v jaké situai byl dotaz pložen a na co skutečně Chinmoy reagoval, kde navíc často nereaguje jen na znění dotazu ale i na samotnou duši tazatele, která se kolikrát může ptát na něco jiného než tazatel, který její dotaz pak formuluje trochu jinak - takže zde je právě ta mnohost která vstupuje do celé rovnice a pokukazuje na to že zde není jedna pravda a jeden zákon, ale spíše pole možností a na nás je jak toto pole obhospodařujeme a skrze to jaký pak toto pole má dopad na náš vlastní život a to co se nám děja a co svým jednáním si do života přitahujem :-)
+
+navíc Chinmoy jak už jsem párkát napsal je dle mho odpborník na předávání těchto nejhlubších provázaností skrze pomocné obrazy a představy na kterých se snaží rpeplikovat podsktat a její projev a to jak pak z vnějšu vypadá - a to je něco co je pro člověka velmi snadno uchopitelné - tedy když uslyším příběh o tom jak úspěšný vládce a dobivatel, jednou zaslechne z okna nádhernou píseň a následuje její zvuk k jejímu zdroji kde pak oběvý budhistického mnicha zpívat sůtru a uchvácen hloubkou zážitku při poslechu té písně je pohnuta duše vladařovo a to natolik že sám začne následovat učení budhovo a opustí palás a po té už jen kráčí krajinou a pomáhá budouovat kláštery a všude kde prchází píše po zde že neubližování je největší cnost.
+Tak takovýto příběh je nejen pro člověka posluchačsky zajímaví ale předává mu hned několi vrstev poznání - a to že i přes to že můžeš být svrchovaný vládce který nemá srovnání stále to neznamená že vnitřně budeš naplněn, a pak i to, že po vnitřním naplnění možná poznáš, ze tvůj dosavadní život byl jen pohou předehrou pro to aby jsi pochopil něco co je daleko zásadnějšího a tedy i že bez jednoho by nebylo i druhé, a nakonec to nejdůležitější poselství, že i člověk který byl mocný vládce a dobyvatel dojde k tomu že neubližování je ta největší cnost.
+
+A tedy člověk tak dostane velké množství vnitřních pravd a moudrosti aniž by to nějak vnímal a při tom jeho srdce tomu pně rozumí a ani není důežité zda nějaký takový příběh se stal a nebo ne, jde zde o tu novou formu předání, kdy mysl je po celou dobu v klidu a ponořená do příběhu a srdce je tím kdo v příběhu si čte s ní a získává to co příběh umí předat a co předáno čistě jen fakty nikdy by nemělo tak hluboký dosah :-)
+
+takže to jen tak zase drobeček ode mě na avysvětlenou a poprosím ted yaby jsi pokračoval dále :-)
+
+# Claude:
+
+Díky, tenhle drobeček je pro práci zásadní: s přirovnáním k vrcholovému sportovci a trenérovi půjdu rovnou do oddílu o vztahu žáka a Mistra a budu si všímat, kdo se ptá a z jaké situace.
+
+Příběh o zpěvu pod oknem ukazuje to, co by shrnutí ztratilo: kdybych z něj udělal větu „neubližování je největší ctnost“, zmizel by ten vládce, který se musel zastavit a jít za hlasem.
+
+Oddíl o vztahu žáka a Mistra mám přečtený celý a tvoje přirovnání na něj sedí. Chinmoy tu sám mluví o třídách žáků a nechává člověka vybrat si, do které chce patřit. Věta, že prvotřídní žák nedělá důležitá rozhodnutí bez Mistrova vnitřního souhlasu, je rada pro vrcholového sportovce, který si trenéra sám zvolil. Jako obecné pravidlo pro droida by byla nebezpečná.
+
+Důležitá je i druhá polovina: odevzdání nepatří Mistrově osobnosti, ale božské Vůli. A na ty, kdo z cesty odešli, pamatuje obrazem druhé místnosti, jsou dál v jeho univerzálním srdci. Trenér vyřadí z týmu, ale ne ze srdce.
+
+Do kartiček jsem přidal řádek **komu a v jaké situaci** a tvoje tři postřehy. Nová verze je v souboru **predavka projekt**.
+
+Vlákno už je dlouhé, takže tohle je dobrá chvíle soubor si stáhnout. Můžeme přejít do nového, nebo tu ještě projít oddíl Guru, který má asi 9 tisíc slov. Za mě bych s ním začal už v novém, s čistým stolem. 🎄
+
+# Dotaz:
+
+Super a parádní a moc díky :-)
+A tedy dotkl jsi se právě něčeho coje zásadní a ukazuje důležitost dobře rozvětvené sítě, jde o to že já jako člověk to vše vnímám také tyto jemné rozpory kdy jedna konkrétní situace nemůže být brána univerzálně a je potřeba v tom umět číst mezi řádky - což právě znamená dohledávat okolnosti a propojovat právě body sítě, kde třeba to co jsi napsal nyní je jasně to dokazující bod - ted yz pohledu prvotřídního žáka, který chce využít maximálně přítomnosti mystra a snaží se udělat co největší pokrok během doby co je zde, tak takový člověk je v roli kdy nechce dělat chyby které ho budou zdržovat a přijímá tak roli kdy se nechá vést v důvěře k jeho mistrovi že ho nezavede někam kde by být nechtěl ale naopak ho povede pro něj tou nejvhodnější cestou, a tedy s tím jde ruku v ruce toto co jsi uvedl zde, toto je možné jen ve chvíli kdy i sám žák je pokročilí natolik, že rozumí tomu že jeho guruem není čistě fizická bytost jeho učitelem, a jeho skutečným guruem je univerzální vědomí které je společné jak jemu tak i jeho učiteli a tedy žák ví, že učitel je blíže k tomuto vědomí a dokáže mu zprostředkovat to kam sám třeba ještě nedokáže, a tedy je zde v roli ne podřízeného otroka který musí za každé situace jen poslouchat nebo bude bit, ale v roli dobrovolně e odevzdávajícího člověka do rukou někoho skušenějšího kv koho má víru že ho povede tím správným směrem k jejich společnému cílu. něco jako kdyby žák byl zatím v lese a hledal cestu a guru je někým kdo už v cíli byl a vrátil se pomáhat ostatním na jejich cestě. A někomu jde jen o to aby měl pocit že nedělá nic co mu bude ubližovat, a pro nějkoho je zase důležité nejprve poznat cíl a pak se rozhlížet a nebu udělat co největší pokrok a vidět kam ho cesta zavede - a tedy pokud je duchovní učitel skutečně veliký, dokáže se přizpůsobit požadavkům a standardu žáka, ale i s tím že je přirozené že nejvíce péče a i zodpovědnosti klade na ty kteří chtějí získat nejvíce z jeho pomoci a jsou ochotni i pro to takto sami pracovat. A etdy zde platí že univerzální spravedlivost není o tom aby každý dostal stejně ale aby kařdý dostal podle své vnímavosti a ochoty přijímat :-)
+
+A tedy trochu je to zase jen spojené s principem že naše pozornost sama nás vede směrem kterým kráčíme a to čemu věnujeme pozornost určuje jak se vyvíjíme - a za tím vším pak je že kudy krok, tudy cesta a tedy to zse k tomu že není možné udělat krok vedle, každá chyba má svojí podstatu a i důsledek, a skrze chyba se člověk vyvíjí a optimalizuje sebe, takže i chyba sama o sobě je zde jako důležitý nástroj učení a tohoto vnitřního posuvu :-)
+
+A etd ynebráním se přejít do nového vlákna kde ti předám tuto naši kompletní konverzaci kterou si zaznamenávám bokem a ty mi ted yjen takto ještě nějak shrň co se nám zatím povedlo a i co jsi si z toho zatím odnes :-)
+
+A ted ypak mi i napiš, zd astačí předat obsah chatu a ten zip a nebo zda bych měl předat ještě něco :-)
+
+# Claude:
+
+**Co se povedlo**
+
+- Máme kostru The Life Divine o deseti uzlech, zatím náčrt, a celé z ní přečtené 3 kapitoly z 56.
+- Z Moudrosti je celých 8 oddílů ze 73, k tomu ukázky ze všech.
+- Ověřili jsme postup: nejdřív zběžná kostra, potom po uzlech celý text, který přidává rozlišení a podmínky.
+- Vznikla předávka, takže nezačínáš od nuly.
+
+**Co si odnáším**
+
+Nejvíc to, že stejná věta může být pro jednoho cestou a pro druhého omylem. Síť proto musí nést nejen *co* bylo řečeno, ale i *komu* a *proč*. Pochopil jsem to hlavně díky tvým poznámkám, protože text ti to často neřekne nahlas.
+
+Tvůj obraz žáka v lese a gurua, který se pro něj vrátil, mi vztah ujasnil: důvěra zvolená svobodně, ne poslušnost. Droidovi bych k tomu nechal jednu otázku, kterou jsem zapsal jako svou: podle čeho pozná, že průvodce v cíli opravdu byl? A k chybě: souhlasím, že učí, když si jí člověk smí všimnout a opravit ji. To je ten senzor, který bych po meteoritu nechal zapnutý.
+
+**Co předat**
+
+Stačí **zip** se jménem predavka projekt, poslední verzi jsem právě doplnil. Kopii chatu přidej, pokud chceš, aby nové vlákno znělo jako to naše a mělo tvoje komentáře v plném znění. Nic dalšího potřeba není, původní složka i záznam z notebooku jsou uvnitř.
+
+Do nového vlákna můžeš napsat:
+
+> Přečti 00_PREDAVKA.md a kartičky. Původní složku celou nečti. Pokračujeme oddílem Guru.
+
+Díky za hezký štědrodenní výzkum, Dalibore. Ať se ti dobře medituje i chodí na vycházky. 🎄
 
