@@ -994,11 +994,11 @@ Aurobindo moves from the modes of knowledge to a systematic account of the limit
 - **Subliminal** is not merely the unconscious: Aurobindo describes it as a wider inner consciousness, including mental, vital and subtle-physical ranges. He attributes expanded forms of perception and memory to it; these stronger claims remain part of his metaphysical account.
 - **Superconscient** denotes higher ranges of consciousness, which Aurobindo connects with spiritual realisation and Sachchidananda.
 - He begins to enumerate the “boundaries” or major forms of human ignorance. The first three discussed in our reading are:
-  1. **Ignorance of the Self:** identifying the whole being with the surface personality.
-  2. **Ignorance of the world:** experiencing the wider existence as external and separate rather than as part of a larger unity.
-  3. **Ignorance of the temporal:** treating the present embodied life and its accessible memory as the whole temporal extent of one's being; Aurobindo's account here includes the wider evolution of the soul and rebirth.
+  1. **Ignorance of the Self:** identifying the whole being with the surface personality and remaining unaware of the deeper, subliminal and superconscient ranges.
+  2. **Ignorance of the temporal:** treating the present embodied life, its birth and death, and its accessible memory as the whole temporal extent of one's being; Aurobindo's account includes a wider becoming in Time and the possibility of rebirth.
+  3. **Ignorance of the world:** experiencing the wider existence as external and separate rather than as a larger unity of which one's body, life and mind are local formations.
 
-**Ordering note:** The conversation summary grouped these first three as ignorance of self, time and world. The exact order and full wording of Aurobindo's numbered categories should be checked against the primary text during the second pass; the present notes preserve the concepts discussed without claiming a definitive list or order beyond the portion read.
+This order follows the sequence in the source passage. The chapter continues beyond the third boundary; no complete list or final conclusion is implied here.
 
 Aurobindo uses images of the body as a knot in undivided Matter, life as a vortex in undivided Life, and mind as a station or centre in undivided Mind. The vortex image has a clear resonance with the user's own metaphors of local forms arising within a wider medium, but the analogy should not be mistaken for an identical theory.
 
